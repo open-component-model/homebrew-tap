@@ -4,20 +4,20 @@
 class Ocm < Formula
   desc "The OCM CLI makes it easy to create component versions and embed them in build processes."
   homepage "https://ocm.software/"
-  version "0.56.0"
+  version "0.57.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/open-component-model/ocm/releases/download/v0.56.0/ocm-0.56.0-darwin-amd64.tar.gz"
-      sha256 "9665915f5fc16e2e55bd023dc5844fde88034db4796e984f2dd49cb940261c10"
+      url "https://github.com/open-component-model/ocm/releases/download/v0.57.0/ocm-0.57.0-darwin-amd64.tar.gz"
+      sha256 "58f51afa8fbc00810c4cd63946ac8a68202fc494b36444cb9daa7ff9f7475bab"
 
       def install
         bin.install "ocm"
       end
     end
     on_arm do
-      url "https://github.com/open-component-model/ocm/releases/download/v0.56.0/ocm-0.56.0-darwin-arm64.tar.gz"
-      sha256 "570969852c6832b8c3777cc0d749a939564885889c8443636606925ce1dddb59"
+      url "https://github.com/open-component-model/ocm/releases/download/v0.57.0/ocm-0.57.0-darwin-arm64.tar.gz"
+      sha256 "2cfcfd77ae9cc7e7275bdcabe8c68bbc5f35a388e851f016516206dfeb97b8ef"
 
       def install
         bin.install "ocm"
@@ -28,8 +28,8 @@ class Ocm < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/open-component-model/ocm/releases/download/v0.56.0/ocm-0.56.0-linux-amd64.tar.gz"
-        sha256 "7a37e18666843a8f62f98d9f10ecf2990f7e88aa0718d2de03dea722277c34b0"
+        url "https://github.com/open-component-model/ocm/releases/download/v0.57.0/ocm-0.57.0-linux-amd64.tar.gz"
+        sha256 "3606a43d77cf36cfb8b55692164c6ec8da4163cdec0df4e2ca58556e4097e5dc"
 
         def install
           bin.install "ocm"
@@ -38,8 +38,8 @@ class Ocm < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/open-component-model/ocm/releases/download/v0.56.0/ocm-0.56.0-linux-arm64.tar.gz"
-        sha256 "3b76fe202d0c45b6b416e6c477c9b6f16efb8ee4d7886963b58900f7796f1ad7"
+        url "https://github.com/open-component-model/ocm/releases/download/v0.57.0/ocm-0.57.0-linux-arm64.tar.gz"
+        sha256 "c8965e687923e03fc5be01b2a64eb1639c7ab41f3e77de7458bd3d7d7768af42"
 
         def install
           bin.install "ocm"
